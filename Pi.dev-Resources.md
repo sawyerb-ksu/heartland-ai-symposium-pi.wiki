@@ -1,4 +1,4 @@
-# Pi.dev Resources
+# Resources
 
 **What a harness is**
 * General definition: *“An agent harness is the software layer that runs an agent session. It turns a language model into an agent by connecting the model to context and tools, coordinating the agent loop, and maintaining session state as the work progresses.”*
