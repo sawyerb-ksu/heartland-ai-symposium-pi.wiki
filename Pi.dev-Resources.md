@@ -39,7 +39,7 @@
 
 ## K-State Library Resources
 
-### Research Guides
+## Research Guides
 
 [Artificial Intelligence Studio](https://guides.lib.k-state.edu/innovation-lab/ai-studio)
 
