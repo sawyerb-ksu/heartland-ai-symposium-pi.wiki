@@ -11,9 +11,9 @@ Welcome to the Heartland AI Symposium Pi workshop wiki. This space collects docu
 
 ### Downloadable Files
 
-All handouts and presentation slides:
+All handouts and presentation slides are hosted in the main repository `resources` directory:
 
-* [Workshop Resources.pdf](Documents/Workshop_Resources.pdf) – Printable handout version of the Pi.dev Resources wiki page
-* [Pi.dev AI Coding Assistant Cheat Sheet.pdf](Documents/Pi.dev%20AI%20Coding%20Assistant%20Cheat%20Sheet.pdf) – Printable handout / cheat sheet version of the pi --help reference
-* [PresentationSlides.pptx](Documents/Installation%20and%20Documentation.pptx) – Slide deck covering installation and documentation overview
+* [Workshop Resources.pdf](https://raw.githubusercontent.com/sawyerb-ksu/heartland-ai-symposium-pi/master/resources/Workshop_Resources.pdf) – Printable handout version of the Pi.dev Resources wiki page
+* [Pi.dev AI Coding Assistant Cheat Sheet.pdf](https://raw.githubusercontent.com/sawyerb-ksu/heartland-ai-symposium-pi/master/resources/Pi.dev%20AI%20Coding%20Assistant%20Cheat%20Sheet.pdf) – Printable handout / cheat sheet version of the pi --help reference
+* [PresentationSlides.pptx](https://raw.githubusercontent.com/sawyerb-ksu/heartland-ai-symposium-pi/master/PresentationSlides.pptx) – Slide deck covering installation and documentation overview
 
