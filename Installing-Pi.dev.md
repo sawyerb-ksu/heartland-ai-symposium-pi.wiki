@@ -55,3 +55,31 @@ ollama launch pi --model lfm3:latest
   }
 }
 ```
+
+##### Library GPT
+1. Open models.json in
+C:\Users\username\.pi\agent
+(create it if Pi didn't)
+2. Paste in the JSON on the right
+3. Go to gpt.lib.k-state.edu (K-State Affiliated Users will only have access to this Open WebUI interface)
+4. Settings › Profile › Account › API keys › Show
+5. Copy your key into "apiKey"
+
+```json
+{
+  "providers": {
+    "librarygpt": {
+      "api": "openai-completions",
+      "apiKey": "ReplaceYourAPIKeyWithinTheQuotationMarks",
+      "baseUrl": "https://gpt.lib.k-state.edu/api",
+      "models": [
+        {
+          "contextWindow": 262144,
+          "id": "qwen3.8:27b-q8_0",
+          "input": ["text", "image"]
+        }
+      ]
+    }
+  }
+}
+```
