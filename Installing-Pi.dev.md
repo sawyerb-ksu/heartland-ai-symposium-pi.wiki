@@ -29,6 +29,7 @@ irm https://ollama.com/install.ps1 | iex
 ollama pull lfm3:latest
 ```
 3. With the model installed, launch Pi on it:
+
 [Pi - Ollama Integration](https://docs.ollama.com/integrations/pi) 
 ```powershell
 ollama launch pi --model lfm3:latest
