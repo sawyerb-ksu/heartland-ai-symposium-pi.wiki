@@ -1,6 +1,7 @@
 ## Installation
 [Pi Documentation](pi.dev/docs/latest)
 
+[Your Mama Called](pi.dev/docs/latest)
 ### PowerShell Installation
 1. Open Windows PowerShell and run the installer:
 ```powershell
