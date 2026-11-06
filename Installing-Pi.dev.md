@@ -28,7 +28,7 @@ irm https://ollama.com/install.ps1 | iex
 ```powershell
 ollama pull lfm3:latest
 ```
-3. With the model installed, launch Pi on it:
+3. With the model installed, launch Pi with the model:
 
 [Pi - Ollama Integration](https://docs.ollama.com/integrations/pi) 
 ```powershell
