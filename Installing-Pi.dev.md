@@ -61,9 +61,9 @@ ollama launch pi --model lfm3:latest
 C:\Users\username\.pi\agent
 (create it if Pi didn't)
 2. Paste in the JSON on the right
-3. Go to gpt.lib.k-state.edu (K-State Affiliated Users will only have access to this Open WebUI interface)
+3. Go to [gpt.lib.k-state.edu](https://gpt.lib.k-state.edu/) (K-State Affiliated Users will only have access to this Open WebUI interface)
 4. Settings › Profile › Account › API keys › Show
-5. Copy your key into "apiKey"
+5. Copy your key into "apiKey" (Workshop Attendees will be provide with a temporary API Key)
 
 ```json
 {
