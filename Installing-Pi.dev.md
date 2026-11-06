@@ -74,9 +74,8 @@ C:\Users\username\.pi\agent
       "baseUrl": "https://gpt.lib.k-state.edu/api",
       "models": [
         {
-          "contextWindow": 262144,
           "id": "qwen3.8:27b-q8_0",
-          "input": ["text", "image"]
+          "contextWindow": 256000
         }
       ]
     }
