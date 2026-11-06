@@ -1,5 +1,5 @@
 ## Installation
-[Pi Documentation](pi.dev/docs/latest)
+[Pi Documentation](https://pi.dev/)
 
 ### PowerShell Installation
 1. Open Windows PowerShell and run the installer:
@@ -38,7 +38,7 @@ ollama launch pi --model lfm3:latest
     "ollama": {
       "api": "openai-completions",
       "apiKey": "ollama",
-      "baseUrl": "https//127.9.9.1:11434/v1",
+      "baseUrl": "http://localhost:11434/v1",
       "models": [
         {
           "id": "lfm3:latest",
