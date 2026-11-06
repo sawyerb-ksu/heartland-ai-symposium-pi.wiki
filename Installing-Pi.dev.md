@@ -19,6 +19,7 @@ $env:PATH = "C:\Users\username\AppData\Local\pi-node\current;$env:PATH"
 #### Adding a Provider (LLM)
 
 ##### Ollama LLM
+[Ollama Documentation](https://docs.ollama.com/quickstart)
 1. Download Ollama for Windows, or install it with PowerShell:
 ```powershell
 irm https://ollama.com/install.ps1 | iex
@@ -28,6 +29,7 @@ irm https://ollama.com/install.ps1 | iex
 ollama pull lfm3:latest
 ```
 3. With the model installed, launch Pi on it:
+[Pi - Ollama Integration](https://docs.ollama.com/integrations/pi) 
 ```powershell
 ollama launch pi --model lfm3:latest
 ```
